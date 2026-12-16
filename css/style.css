@@ -1,7 +1,7 @@
 body {
     font-family: 'Times New Roman', Times, serif;
     line-height: 1.6;
-    color:cornflowerblue;
+    color:rgb(0, 0, 0);
     margin: 0;
 }
 
@@ -42,4 +42,20 @@ footer {
     background-color:aqua;
     text-align: center;
     padding: 1.5rem 1rem;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+        text-align: center;
+    }
+
+    nav a {
+        padding: 0.9rem;
+    }
+
+    header {
+        padding: 1.5rem 1rem;
+    }
 }
