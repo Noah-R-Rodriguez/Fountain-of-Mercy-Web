@@ -1,0 +1,45 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    color:cornflowerblue;
+    margin: 0;
+}
+
+header {
+    background-color:aliceblue;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    background-color:chocolate
+}
+
+nav a {
+    display:block;
+    padding: 1rem;
+    text-decoration: none;
+    color:blue;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+main{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+footer {
+    background-color:aqua;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
